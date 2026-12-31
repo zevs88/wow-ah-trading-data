@@ -1,0 +1,44 @@
+{
+  "source_file": "AuctionMin.lua",
+  "source_size_bytes": 12706895,
+  "root_sections": {
+    "showAge": null,
+    "lastScanAt": null,
+    "auto": null,
+    "highlightDeals": null,
+    "showActivity": null,
+    "realms": 1,
+    "requireShift": null,
+    "showTrend": null,
+    "showListed": null,
+    "showStack": null,
+    "learnFromSearches": null,
+    "showSold": null,
+    "watch": null,
+    "dealFilters": 5,
+    "version": null
+  },
+  "selected_realm": "-Alliance",
+  "realm_sections": {
+    "scannedAt": null,
+    "observed": 2,
+    "activity": 32310,
+    "lots": 19080,
+    "items": 35610,
+    "history": 35610,
+    "itemKeys": 206
+  },
+  "all_realms": [
+    "-Alliance"
+  ],
+  "output_files": [
+    "AuctionMin.sqlite",
+    "activity.csv",
+    "export_info.json",
+    "history.csv",
+    "items.csv",
+    "lots.csv",
+    "tracked_items.csv"
+  ],
+  "note": "Activity values are addon estimates inferred from scans, not confirmed sales."
+}
