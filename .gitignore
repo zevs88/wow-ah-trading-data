@@ -1,0 +1,7 @@
+
+# Local AuctionMin SQLite databases
+*/Export_Data/AuctionMin.sqlite
+*/Export_Data/AuctionMin.sqlite-journal
+*/Export_Data/AuctionMin.sqlite-wal
+*/Export_Data/AuctionMin.sqlite-shm
+desktop.ini

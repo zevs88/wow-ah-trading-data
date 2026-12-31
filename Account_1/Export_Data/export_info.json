@@ -1,0 +1,45 @@
+{
+  "account": "Account_1",
+  "source_file": "C:\\Program Files (x86)\\World of Warcraft\\_forever_\\WTF\\Account\\1193838077#1\\SavedVariables\\AuctionMin.lua",
+  "source_size_bytes": 14424874,
+  "selected_realm": "-Alliance",
+  "all_realms": [
+    "-Alliance"
+  ],
+  "root_sections": {
+    "showAge": null,
+    "lastScanAt": null,
+    "auto": null,
+    "showStack": null,
+    "showActivity": null,
+    "realms": 1,
+    "requireShift": null,
+    "showTrend": null,
+    "showListed": null,
+    "version": null,
+    "learnFromSearches": null,
+    "showSold": null,
+    "watch": null,
+    "dealFilters": 5,
+    "highlightDeals": null
+  },
+  "realm_sections": {
+    "scannedAt": null,
+    "observed": 2,
+    "activity": 35692,
+    "lots": 20580,
+    "items": 37924,
+    "history": 37924,
+    "itemKeys": 206
+  },
+  "output_files": [
+    "AuctionMin.sqlite",
+    "activity.csv",
+    "export_info.json",
+    "history.csv",
+    "items.csv",
+    "lots.csv",
+    "tracked_items.csv"
+  ],
+  "note": "Activity values are addon estimates inferred from scans, not confirmed sales."
+}
