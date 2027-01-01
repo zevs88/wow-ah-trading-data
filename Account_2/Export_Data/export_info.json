@@ -1,7 +1,7 @@
 {
   "account": "Account_2",
   "source_file": "C:\\Program Files (x86)\\World of Warcraft\\_forever_\\WTF\\Account\\1177623753#1\\SavedVariables\\AuctionMin.lua",
-  "source_size_bytes": 16045286,
+  "source_size_bytes": 17169220,
   "selected_realm": "-Alliance",
   "all_realms": [
     "-Alliance"
@@ -10,27 +10,27 @@
     "showAge": null,
     "lastScanAt": null,
     "auto": null,
-    "highlightDeals": null,
+    "version": null,
     "showActivity": null,
-    "learnFromSearches": null,
+    "realms": 1,
     "requireShift": null,
     "showTrend": null,
-    "showSold": null,
-    "showStack": null,
-    "realms": 1,
     "showListed": null,
+    "highlightDeals": null,
+    "learnFromSearches": null,
+    "showSold": null,
     "watch": null,
     "dealFilters": 5,
-    "version": null
+    "showStack": null
   },
   "realm_sections": {
     "scannedAt": null,
     "observed": 2,
-    "activity": 38718,
-    "lots": 21713,
-    "items": 39902,
-    "history": 39902,
-    "itemKeys": 413
+    "activity": 38728,
+    "lots": 24194,
+    "items": 41873,
+    "history": 41873,
+    "itemKeys": 594
   },
   "output_files": [
     "AuctionMin.sqlite",
